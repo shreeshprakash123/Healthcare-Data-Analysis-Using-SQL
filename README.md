@@ -250,7 +250,7 @@ The sample dataset does not specify a currency.
 ## Project Files
 
 - [Healthcare Analysis SQL](Healthcare_Analysis.sql)
-- [Tutorial Output Comparison](Screenshot_Comparison.sql)
+-[Tutorial Output Comparison](Health%20care%20analysis.sql)
 
 ## How to Run the Project
 
