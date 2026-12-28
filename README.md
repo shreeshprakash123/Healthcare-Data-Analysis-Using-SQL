@@ -285,7 +285,4 @@ too small to support general clinical conclusions.
 
 ## Reference
 
-This guided project is based on the sample dataset and
-analytical questions provided by GeeksforGeeks.
-
-[Healthcare Data Analysis Using SQL](https://www.geeksforgeeks.org/sql/healthcare-data-analysis-using-sql/)
+GeeksforGeeks
